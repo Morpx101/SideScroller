@@ -1,20 +1,20 @@
 using UnityEngine;
 
+
 public class CameraController : MonoBehaviour
 {
-    Transform playerTransform;
-    [SerializeField] Vector3 offset;
+    [SerializeField] Transform playerTransform;
+    [SerializeField] float cameraMoveSpeed;
+    Vector3 offset;
 
-    void Start()
+    private void Start()
     {
-        playerTransform = FindAnyObjectByType<PlayerController>().transform;
         offset = transform.position - playerTransform.position;
     }
 
+
     void FixedUpdate()
     {
-        transform.position = playerTransform.position + offset;
+        transform.position = Vector3.Lerp(transform.position, playerTransform.position + offset, cameraMoveSpeed * Time.deltaTime);
     }
-
-
 }

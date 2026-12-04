@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1481559059130034201}
   - component: {fileID: 1989064742153474881}
   - component: {fileID: 5140946743237395137}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: block_strong_coin_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 6789131729472856539}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.5089496, y: 4.54, z: 0}
+  m_LocalPosition: {x: 1.474406, y: 4.493, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -175,7 +175,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.004578054, y: -0.44864893}
+  m_Offset: {x: -0.005439043, y: -0.4908347}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -185,7 +185,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.89928305, y: 0.10270214}
+  m_Size: {x: 0.7012687, y: 0.018330574}
   m_EdgeRadius: 0
 --- !u!114 &5140946743237395137
 MonoBehaviour:
@@ -199,5 +199,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 034e53e4733c80646889ac32bb9ed75a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlockBreaker
-  blockBreakerParticleEffect: {fileID: 6768412094289523533, guid: 66476b7d6581c1a41a1db96c4aeeaf85, type: 3}
-  CoinPickup: {fileID: 2584844863199176634, guid: 9da5a7a8134708f49aa4209e3d6da54c, type: 3}
+  blockBreakerParticleEffect: {fileID: 4199715191041900810, guid: 4d341078964bb5048a37ac687780dfc5, type: 3}
+  PowerUpPickup: {fileID: 5447019896409510652, guid: 9e774254a6263b34b85798d1babac185, type: 3}
